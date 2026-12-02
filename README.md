@@ -90,15 +90,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**1,058 free tools** on 6 shelves (science, everyday, money, documents, vehicles and collecting), **372 interactive Learn pages** for school students, **727 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**1,058 free tools** on 6 shelves (science, everyday, money, documents, vehicles and collecting), **372 interactive Learn pages** for school students, **731 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [Ergometer Link](https://fibub.com/everyday/ergometer-link/) <sub>#T1080</sub> | [Lead isotopes show Earth's oldest crust stopped feeding new magma about 2.63 billion years ago](https://fibub.com/blog/discoveries/pb-isotopes-ancient-crust-reservoirs-vanish-2-63-billion-years-change-point/) <sub>· 30 Nov 2026</sub> |
-| [Live Trackers](https://fibub.com/everyday/live-trackers/) <sub>#T1079</sub> | [Planck's polarisation maps still show a 0.37° twist after a new calibration cross-check](https://fibub.com/blog/discoveries/cosmic-birefringence-0-37-degrees-planck-differential-calibration-rotator-check/) <sub>· 30 Nov 2026</sub> |
-| [Step Counter](https://fibub.com/everyday/step-counter/) <sub>#T1078</sub> | [JWST finds a lensed star complex at redshift 6.64 with about 0.4 % of the Sun's oxygen](https://fibub.com/blog/discoveries/lap1-jwst-metal-poor-star-complex-z-6-64-magnitude-check/) <sub>· 29 Nov 2026</sub> |
-| [G-Force Meter](https://fibub.com/everyday/g-force-meter/) <sub>#T1077</sub> | [158 black hole mergers show two favourite masses, 10 and 35 times the Sun](https://fibub.com/blog/discoveries/gwtc-4-black-hole-mass-peaks-10-35-solar-masses-chirp-check/) <sub>· 29 Nov 2026</sub> |
-| [Speedometer](https://fibub.com/everyday/speedometer/) <sub>#T1076</sub> | [A primordial black hole inside a Sun-like star needs about 0.07 solar masses before it forms a disk](https://fibub.com/blog/discoveries/primordial-black-hole-inside-sun-like-star-atom-sized-horizon-disk-threshold/) <sub>· 28 Nov 2026</sub> |
+| [Ergometer Link](https://fibub.com/everyday/ergometer-link/) <sub>#T1080</sub> | [Gemini images split the 1181 supernova remnant Pa 30 into knots about 10¹⁶ cm across, and its surviving star got a kick under 100 km/s](https://fibub.com/blog/discoveries/pa-30-supernova-1181-knots-1e16-cm-kick-under-100-km-s/) <sub>· 02 Dec 2026</sub> |
+| [Live Trackers](https://fibub.com/everyday/live-trackers/) <sub>#T1079</sub> | [Car front rails filled with composite metal foam stay under head-injury limits at 32 to 48 % higher crash speeds in simulations](https://fibub.com/blog/discoveries/composite-metal-foam-crash-rails-raise-safe-impact-speed-32-48-percent/) <sub>· 02 Dec 2026</sub> |
+| [Step Counter](https://fibub.com/everyday/step-counter/) <sub>#T1078</sub> | [Before Webb saw it merge, an Andromeda giant had been swelling for years: a 344-solar-radius star checked](https://fibub.com/blog/discoveries/m31-agb-star-slow-brightening-before-merger-radius-350-suns-hr-diagram/) <sub>· 01 Dec 2026</sub> |
+| [G-Force Meter](https://fibub.com/everyday/g-force-meter/) <sub>#T1077</sub> | [A lithium niobate chip makes 4.2 mW of 390 nm ultraviolet light, about 8 × 10¹⁵ photons a second](https://fibub.com/blog/discoveries/lithium-niobate-chip-4-2-mw-uv-390-nm-photon-flux/) <sub>· 01 Dec 2026</sub> |
+| [Speedometer](https://fibub.com/everyday/speedometer/) <sub>#T1076</sub> | [Lead isotopes show Earth's oldest crust stopped feeding new magma about 2.63 billion years ago](https://fibub.com/blog/discoveries/pb-isotopes-ancient-crust-reservoirs-vanish-2-63-billion-years-change-point/) <sub>· 30 Nov 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -169,9 +169,9 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
+- 🔀 **02 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-02 research articles](https://github.com/nihalunfc/fibub/pull/273)
+- 🔀 **01 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-01 research articles](https://github.com/nihalunfc/fibub/pull/272)
 - 🔀 **30 Nov 2026** · fibub.com: [ArticlePipeline01: 2026-11-30 research articles](https://github.com/nihalunfc/fibub/pull/268)
-- 🔀 **29 Nov 2026** · fibub.com: [ArticlePipeline01: 2026-11-29 research articles](https://github.com/nihalunfc/fibub/pull/267)
-- 🔀 **28 Nov 2026** · fibub.com: [Get fibub ready for Google Discover and News, plus scheduled publishing](https://github.com/nihalunfc/fibub/pull/263)
 - 🔀 **23 Nov 2026** · nihalsulaiman.com: [Courses: NCERT Class 8 Science and Maths](https://github.com/nihalunfc/nihalunfc.github.io/pull/67)
 - 🔀 **23 Nov 2026** · nihalsulaiman.com: [Courses: NCERT Class 11 and Class 12 Maths](https://github.com/nihalunfc/nihalunfc.github.io/pull/66)
 - 🔀 **23 Nov 2026** · Swarm Intelligence engine: [Wildfire: rule-led hybrid swarm at 1,000 drones](https://github.com/nihalunfc/swarm-intelligence/pull/27)
@@ -200,7 +200,7 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 30 Nov 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 02 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 30 Nov 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 23 Nov 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
 | **Hospitality BI portfolio**<br><sub>Star-schema warehouse of 640k bookings, 10 data-quality checks, revenue command centre, staff schedule builder</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Python, SQL | Feb 2026 | 05 Nov 2026 | [Code](https://github.com/nihalunfc/hotel-business) · [Live](https://nihalsulaiman.com/projects/hospitality-bi/overview/) |
