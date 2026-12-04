@@ -90,15 +90,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**1,058 free tools** on 6 shelves (science, everyday, money, documents, vehicles and collecting), **372 interactive Learn pages** for school students, **733 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**1,058 free tools** on 6 shelves (science, everyday, money, documents, vehicles and collecting), **372 interactive Learn pages** for school students, **735 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [Ergometer Link](https://fibub.com/everyday/ergometer-link/) <sub>#T1080</sub> | [Europa Clipper's REASON radar will sound Europa's ice to 30 km at 9 MHz and to 3 km at 60 MHz, with 300 m and 30 m resolution](https://fibub.com/blog/discoveries/europa-clipper-reason-radar-9-60-mhz-ice-depth-resolution/) <sub>· 03 Dec 2026</sub> |
-| [Live Trackers](https://fibub.com/everyday/live-trackers/) <sub>#T1079</sub> | [Europa Clipper flies past Earth on its way to 49 close passes of Europa: the gravity-assist maths, checked](https://fibub.com/blog/discoveries/europa-clipper-earth-flyby-gravity-assist-49-europa-flybys-orbit-maths/) <sub>· 03 Dec 2026</sub> |
-| [Step Counter](https://fibub.com/everyday/step-counter/) <sub>#T1078</sub> | [Gemini images split the 1181 supernova remnant Pa 30 into knots about 10¹⁶ cm across, and its surviving star got a kick under 100 km/s](https://fibub.com/blog/discoveries/pa-30-supernova-1181-knots-1e16-cm-kick-under-100-km-s/) <sub>· 02 Dec 2026</sub> |
-| [G-Force Meter](https://fibub.com/everyday/g-force-meter/) <sub>#T1077</sub> | [Car front rails filled with composite metal foam stay under head-injury limits at 32 to 48 % higher crash speeds in simulations](https://fibub.com/blog/discoveries/composite-metal-foam-crash-rails-raise-safe-impact-speed-32-48-percent/) <sub>· 02 Dec 2026</sub> |
-| [Speedometer](https://fibub.com/everyday/speedometer/) <sub>#T1076</sub> | [Before Webb saw it merge, an Andromeda giant had been swelling for years: a 344-solar-radius star checked](https://fibub.com/blog/discoveries/m31-agb-star-slow-brightening-before-merger-radius-350-suns-hr-diagram/) <sub>· 01 Dec 2026</sub> |
+| [Ergometer Link](https://fibub.com/everyday/ergometer-link/) <sub>#T1080</sub> | [Welopō‘ai, 8.46 parsecs away: a red dwarf circled by a heavier white dwarf every 9.83 years, with 1.037 solar masses between them](https://fibub.com/blog/discoveries/welopoai-triple-star-white-dwarf-kepler-third-law-1-037-solar-masses/) <sub>· 04 Dec 2026</sub> |
+| [Live Trackers](https://fibub.com/everyday/live-trackers/) <sub>#T1079</sub> | [Comet Encke's bare nucleus measured at 328 K and about twice as long as it is wide in Subaru infrared data](https://fibub.com/blog/discoveries/comet-encke-nucleus-328-k-subaru-mid-infrared-hotter-than-fast-spinning-balance/) <sub>· 04 Dec 2026</sub> |
+| [Step Counter](https://fibub.com/everyday/step-counter/) <sub>#T1078</sub> | [Europa Clipper's REASON radar will sound Europa's ice to 30 km at 9 MHz and to 3 km at 60 MHz, with 300 m and 30 m resolution](https://fibub.com/blog/discoveries/europa-clipper-reason-radar-9-60-mhz-ice-depth-resolution/) <sub>· 03 Dec 2026</sub> |
+| [G-Force Meter](https://fibub.com/everyday/g-force-meter/) <sub>#T1077</sub> | [Europa Clipper flies past Earth on its way to 49 close passes of Europa: the gravity-assist maths, checked](https://fibub.com/blog/discoveries/europa-clipper-earth-flyby-gravity-assist-49-europa-flybys-orbit-maths/) <sub>· 03 Dec 2026</sub> |
+| [Speedometer](https://fibub.com/everyday/speedometer/) <sub>#T1076</sub> | [Gemini images split the 1181 supernova remnant Pa 30 into knots about 10¹⁶ cm across, and its surviving star got a kick under 100 km/s](https://fibub.com/blog/discoveries/pa-30-supernova-1181-knots-1e16-cm-kick-under-100-km-s/) <sub>· 02 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -169,9 +169,9 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
+- 🔀 **04 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-04 research articles](https://github.com/nihalunfc/fibub/pull/275)
 - 🔀 **03 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-03 research articles](https://github.com/nihalunfc/fibub/pull/274)
 - 🔀 **02 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-02 research articles](https://github.com/nihalunfc/fibub/pull/273)
-- 🔀 **01 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-01 research articles](https://github.com/nihalunfc/fibub/pull/272)
 - 🔀 **23 Nov 2026** · nihalsulaiman.com: [Courses: NCERT Class 8 Science and Maths](https://github.com/nihalunfc/nihalunfc.github.io/pull/67)
 - 🔀 **23 Nov 2026** · nihalsulaiman.com: [Courses: NCERT Class 11 and Class 12 Maths](https://github.com/nihalunfc/nihalunfc.github.io/pull/66)
 - 🔀 **23 Nov 2026** · Swarm Intelligence engine: [Wildfire: rule-led hybrid swarm at 1,000 drones](https://github.com/nihalunfc/swarm-intelligence/pull/27)
@@ -200,7 +200,7 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 03 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 04 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 30 Nov 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 23 Nov 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
 | **Hospitality BI portfolio**<br><sub>Star-schema warehouse of 640k bookings, 10 data-quality checks, revenue command centre, staff schedule builder</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Python, SQL | Feb 2026 | 05 Nov 2026 | [Code](https://github.com/nihalunfc/hotel-business) · [Live](https://nihalsulaiman.com/projects/hospitality-bi/overview/) |
