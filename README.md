@@ -90,15 +90,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**1,252 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **797 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**1,252 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **927 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [Data check notebook](https://fibub.com/science/data-check-notebook/) <sub>#T1274</sub> | [How time zones and daylight saving work, and why the gap changes](https://fibub.com/blog/guides/world-clock/) <sub>· 05 Dec 2026</sub> |
-| [Unit-safe formula sheet](https://fibub.com/science/unit-safe-formula-sheet/) <sub>#T1273</sub> | [Why long or low-voltage cable runs need thicker wire: voltage drop explained](https://fibub.com/blog/guides/wire-size-calculator/) <sub>· 05 Dec 2026</sub> |
-| [Reading ruler](https://fibub.com/everyday/reading-ruler/) <sub>#T1272</sub> | [How words per minute is measured: net vs gross WPM and accuracy](https://fibub.com/blog/guides/typing-test/) <sub>· 05 Dec 2026</sub> |
-| [Dyslexia-friendly reader](https://fibub.com/everyday/dyslexia-friendly-reader/) <sub>#T1271</sub> | [How 2FA authenticator codes work: TOTP and HOTP explained step by step](https://fibub.com/blog/guides/totp-tester/) <sub>· 05 Dec 2026</sub> |
-| [Luggage size checker](https://fibub.com/everyday/luggage-size-checker/) <sub>#T1270</sub> | [How passphrase encryption works: AES-GCM, salt and PBKDF2 in plain words](https://fibub.com/blog/guides/text-encryption/) <sub>· 05 Dec 2026</sub> |
+| [Data check notebook](https://fibub.com/science/data-check-notebook/) <sub>#T1274</sub> | [What makes XML well-formed, and why spacing it out changes nothing](https://fibub.com/blog/guides/xml-formatter/) <sub>· 06 Dec 2026</sub> |
+| [Unit-safe formula sheet](https://fibub.com/science/unit-safe-formula-sheet/) <sub>#T1273</sub> | [Who can claim home office costs? Working from home and tax in Canada, the UK and the US](https://fibub.com/blog/guides/work-from-home-expenses/) <sub>· 06 Dec 2026</sub> |
+| [Reading ruler](https://fibub.com/everyday/reading-ruler/) <sub>#T1272</sub> | [How word clouds work, and when they mislead](https://fibub.com/blog/guides/word-cloud-maker/) <sub>· 06 Dec 2026</sub> |
+| [Dyslexia-friendly reader](https://fibub.com/everyday/dyslexia-friendly-reader/) <sub>#T1271</sub> | [What a water heater's first hour rating and temperature rise mean](https://fibub.com/blog/guides/water-heater-size-calculator/) <sub>· 06 Dec 2026</sub> |
+| [Luggage size checker](https://fibub.com/everyday/luggage-size-checker/) <sub>#T1270</sub> | [Why every browser says Mozilla: how user-agent strings work](https://fibub.com/blog/guides/user-agent-reader/) <sub>· 06 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -156,12 +156,12 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🕒 Recent activity
 
 <!-- ACTIVITY:START -->
-- ✅ **05 Dec 2026** · fibub tools: [20 more fibub tool guides, and 10 tool bugs fixed by checking them](https://fibub.com/blog/)
-- ✅ **05 Dec 2026** · fibub tools: [93 more browser tools and 40 tool guides on fibub (December list, part 2)](https://fibub.com/tools/)
-- ✅ **05 Dec 2026** · fibub tools: [95 new free browser tools on fibub (December list, part 1)](https://fibub.com/tools/)
-- ✅ **23 Nov 2026** · Courses: [NCERT Classes 8 to 12 complete on fibub, 14 courses](https://fibub.com/learn/school/)
-- ✅ **23 Nov 2026** · Courses: [Every NCERT subject for Classes 9 to 12 now live on fibub](https://fibub.com/learn/school/)
-- ✅ **22 Nov 2026** · Courses: [NCERT Class 9 and Class 12 science courses live on fibub](https://fibub.com/learn/courses/ncert-class-12-physics/)
+- 🔧 **06 Dec 2026** · N Prime: [Started the N Prime applications catalogue (209 verified uses of primes)](https://nihalsulaiman.com/n-prime/applications/)
+- ✅ **06 Dec 2026** · N Prime: [Issued N Prime progress report 2, at the end of night one](https://nihalsulaiman.com/n-prime/report/)
+- ✅ **06 Dec 2026** · N Prime: [N Prime phase 2a: twin primes, record gaps, Chebyshev races and Goldbach, counted over every prime to 10¹²](https://nihalsulaiman.com/n-prime/results/)
+- ✅ **06 Dec 2026** · N Prime: [Launched the N Prime 3D lab, nine live zoomable 3D views of the primes](https://nihalsulaiman.com/n-prime/3d/)
+- ✅ **06 Dec 2026** · N Prime: [Tested whether prime gaps live on a hidden 3D or folded manifold. They don't; the only folds are arithmetic](https://nihalsulaiman.com/n-prime/3d/#is-there-a-hidden-manifold-the-tests)
+- ✅ **06 Dec 2026** · N Prime: [Published the N Prime roadmap, 40 approaches with pros, cons, limits and compute cost](https://nihalsulaiman.com/n-prime/roadmap/)
 
 <sub>From my <a href="https://nihalsulaiman.com/log/">activity log</a>, where every piece of work is recorded as it happens.</sub>
 <!-- ACTIVITY:END -->
@@ -169,16 +169,16 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
+- 🔀 **06 Dec 2026** · nihalsulaiman.com: [N Prime: applications of prime numbers catalogue](https://github.com/nihalunfc/nihalunfc.github.io/pull/76)
+- 🔀 **06 Dec 2026** · nihalsulaiman.com: [N Prime: progress report 2](https://github.com/nihalunfc/nihalunfc.github.io/pull/78)
+- 🔀 **06 Dec 2026** · nihalsulaiman.com: [N Prime phase 2a: twins, record gaps, races, Goldbach to 10^12](https://github.com/nihalunfc/nihalunfc.github.io/pull/77)
+- 🔀 **06 Dec 2026** · nprime: [Phase 2a: statistics pass to 10^12 (twins, record gaps, races, Goldbach)](https://github.com/nihalunfc/nprime/pull/4)
+- 🔀 **06 Dec 2026** · nprime: [3D lab and manifold tests (phase 1b)](https://github.com/nihalunfc/nprime/pull/3)
+- 🔀 **06 Dec 2026** · nprime: [Phase 1 results: verified to 10^12, fault table, H2-H6, figures](https://github.com/nihalunfc/nprime/pull/2)
+- 🔀 **06 Dec 2026** · fibub.com: [Add blog guides with charts for the other 128 December tools, and fix 27 tool bugs found while checking](https://github.com/nihalunfc/fibub/pull/285)
+- 🔀 **06 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-06 research articles](https://github.com/nihalunfc/fibub/pull/283)
 - 🔀 **05 Dec 2026** · fibub.com: [Add 20 tool guides and fix 10 tool bugs found while checking them](https://github.com/nihalunfc/fibub/pull/282)
-- 🔀 **05 Dec 2026** · fibub.com: [Add 93 new tools (December list, batches 4-6) and 40 tool guides](https://github.com/nihalunfc/fibub/pull/281)
-- 🔀 **05 Dec 2026** · fibub.com: [Add 95 new tools (December list, batches 1-3)](https://github.com/nihalunfc/fibub/pull/280)
-- 🔀 **23 Nov 2026** · nihalsulaiman.com: [Courses: NCERT Class 8 Science and Maths](https://github.com/nihalunfc/nihalunfc.github.io/pull/67)
-- 🔀 **23 Nov 2026** · nihalsulaiman.com: [Courses: NCERT Class 11 and Class 12 Maths](https://github.com/nihalunfc/nihalunfc.github.io/pull/66)
 - 🔀 **23 Nov 2026** · Swarm Intelligence engine: [Wildfire: rule-led hybrid swarm at 1,000 drones](https://github.com/nihalunfc/swarm-intelligence/pull/27)
-- 🔀 **22 Nov 2026** · nihalsulaiman.com: [Courses: NCERT Class 9 and Class 12 science](https://github.com/nihalunfc/nihalunfc.github.io/pull/65)
-- 🔀 **21 Nov 2026** · Swarm Intelligence engine: [First board gate: training the wildfire swarm 2x longer is rejected](https://github.com/nihalunfc/swarm-intelligence/pull/26)
-- 🔀 **21 Nov 2026** · Swarm Intelligence engine: [Board crew: ready for a live LLM run (one task per run, skip paused apps, stricter gate, cost print)](https://github.com/nihalunfc/swarm-intelligence/pull/25)
-- 🔀 **05 Nov 2026** · Hospitality BI portfolio: [Add design for the hotel triage agent crew](https://github.com/nihalunfc/hotel-business/pull/3)
 
 <sub>Merged pull requests from all my public repositories, newest first (up to 3 per repository).</sub>
 <!-- SHIPPED:END -->
@@ -200,8 +200,9 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 05 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 05 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 06 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 06 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
+| **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 06 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 23 Nov 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
 | **Hospitality BI portfolio**<br><sub>Star-schema warehouse of 640k bookings, 10 data-quality checks, revenue command centre, staff schedule builder</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Python, SQL | Feb 2026 | 05 Nov 2026 | [Code](https://github.com/nihalunfc/hotel-business) · [Live](https://nihalsulaiman.com/projects/hospitality-bi/overview/) |
 | **Enveda CASMI 2026**<br><sub>Molecule identification from mass spectra, with a leak-free 300-structure hold-out</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Sep 2026 | 19 Sep 2026 | [Code](https://github.com/nihalunfc/CASMI-2026) · [Write-up](https://nihalsulaiman.com/projects/casmi-2026/) |
