@@ -90,15 +90,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**1,984 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,548 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**1,984 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,552 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [Sedov-Taylor blast](https://fibub.com/science/sedov-taylor/) <sub>#T2221</sub> | [The Sun holds 55 % more silver than the old figure, and the Saha equation shows why it was missed](https://fibub.com/blog/discoveries/sun-silver-55-percent-more-than-thought-ag-i-only-9-percent-neutral-saha-check/) <sub>· 09 Dec 2026</sub> |
-| [Penrose diagrams](https://fibub.com/science/penrose-diagrams/) <sub>#T2220</sub> | [How much of the Sun is not hydrogen or helium? The 2022 figure of Z/X = 0.0225 adds up, and oxygen, carbon and neon make the difference](https://fibub.com/blog/discoveries/sun-heavy-elements-z-x-0-0225-recomputed-oxygen-carbon-neon-give-20-percent-rise/) <sub>· 09 Dec 2026</sub> |
-| [BCS-BEC crossover](https://fibub.com/science/bcs-bec-crossover/) <sub>#T2219</sub> | [YIG film resonance: the fitted gyromagnetic ratio implies a g-factor of 1.44](https://fibub.com/blog/discoveries/yig-film-fmr-gyromagnetic-ratio/) <sub>· 08 Dec 2026</sub> |
-| [Fluid instabilities](https://fibub.com/science/fluid-instabilities/) <sub>#T2218</sub> | [How much wrapping paper does a present need? Sizes, rolls and ribbon](https://fibub.com/blog/guides/wrapping-paper-calculator/) <sub>· 08 Dec 2026</sub> |
-| [Magnetic reconnection](https://fibub.com/science/magnetic-reconnection/) <sub>#T2217</sub> | [What a work order is and what to put on one](https://fibub.com/blog/guides/work-order-maker/) <sub>· 08 Dec 2026</sub> |
+| [Sedov-Taylor blast](https://fibub.com/science/sedov-taylor/) <sub>#T2221</sub> | [JWST spectra of seven hot Jupiters: metallicity 0.5 to 30 times solar, carbon-to-oxygen ratio at or below 0.6 in all](https://fibub.com/blog/discoveries/jwst-seven-hot-jupiters-bowie-align-metallicity-0-5-to-30-times-solar-scale-heights-checked/) <sub>· 11 Dec 2026</sub> |
+| [Penrose diagrams](https://fibub.com/science/penrose-diagrams/) <sub>#T2220</sub> | [JWST hot Jupiters on tilted orbits show stronger carbon dioxide: a 3.7σ difference that rests on seven planets](https://fibub.com/blog/discoveries/jwst-misaligned-hot-jupiters-stronger-co2-colour-3-7-sigma-permutation-test-seven-planets/) <sub>· 11 Dec 2026</sub> |
+| [BCS-BEC crossover](https://fibub.com/science/bcs-bec-crossover/) <sub>#T2219</sub> | [Solar wind from the 2024 eclipse: the coronal energy budget only matches Parker Solar Probe once fast magnetosonic waves are counted](https://fibub.com/blog/discoveries/solar-wind-heating-2024-eclipse-coronal-energy-budget-balances-only-with-fast-mode-waves/) <sub>· 10 Dec 2026</sub> |
+| [Fluid instabilities](https://fibub.com/science/fluid-instabilities/) <sub>#T2218</sub> | [Solar Orbiter: oxygen ions in the solar wind stay more than 16 times hotter than protons out to 1 au](https://fibub.com/blog/discoveries/solar-orbiter-oxygen-ions-stay-more-than-16-times-hotter-than-protons-out-to-1-au/) <sub>· 10 Dec 2026</sub> |
+| [Magnetic reconnection](https://fibub.com/science/magnetic-reconnection/) <sub>#T2217</sub> | [The Sun holds 55 % more silver than the old figure, and the Saha equation shows why it was missed](https://fibub.com/blog/discoveries/sun-silver-55-percent-more-than-thought-ag-i-only-9-percent-neutral-saha-check/) <sub>· 09 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -156,12 +156,12 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🕒 Recent activity
 
 <!-- ACTIVITY:START -->
-- ✅ **09 Dec 2026** · N Prime: [Papers grouped into nine parts by topic; negative results register v1.0](https://nihalsulaiman.com/publications/)
-- ✅ **08 Dec 2026** · N Prime: [Prime clock forecast holds at 10¹², and two registered forecasts hit at 10¹³](https://github.com/nihalunfc/nprime/blob/main/docs/research/PRIMECLOCK_CHECK.md)
-- ✅ **08 Dec 2026** · N Prime: [Where geometry really switches on: sampled networks and a curved bulk](https://nihalsulaiman.com/n-prime/emergent-gravity/)
-- ✅ **08 Dec 2026** · N Prime: [Sleep, anaesthesia and the brain's time count: fewer instants in deep sleep, most in REM, against entropy production](https://github.com/nihalunfc/nprime/blob/main/docs/research/SLEEP_TIME.md)
-- ✅ **08 Dec 2026** · N Prime: [The Riemann zeros as a clock: 0.913 instants per tick](https://nihalsulaiman.com/n-prime/zero-clock/)
-- ✅ **08 Dec 2026** · N Prime: [Altermagnets as emergent clocks (study AM1)](https://nihalsulaiman.com/n-prime/altermagnet-clocks/)
+- ✅ **10 Dec 2026** · N Prime: [Forecasts put to the test: prime clock at 10¹⁴, gap entropy to 10¹⁰⁰, record gaps above 10²⁰](https://nihalsulaiman.com/n-prime/forecasts/)
+- ✅ **10 Dec 2026** · N Prime: [Unfinished parts, sixth batch: two more machine-checked proofs, clocks with many hands](https://nihalsulaiman.com/n-prime/proofs/)
+- ✅ **10 Dec 2026** · N Prime: [Unfinished parts, fifth batch: Penrose's Weyl measure at a singularity, the golden ratio in longer magnet chains, five-fold order in a liquid](https://nihalsulaiman.com/n-prime/singularity/)
+- ✅ **10 Dec 2026** · N Prime: [Unfinished parts, fourth batch: SU(3) confinement, Turing patterns on sheets, emergence with frozen disorder](https://nihalsulaiman.com/n-prime/yang-mills/)
+- ✅ **10 Dec 2026** · N Prime: [Unfinished parts, third batch: two-fake spoofs, the 2-SAT window as an onset, the fault atlas](https://nihalsulaiman.com/n-prime/odd-perfect/)
+- ✅ **10 Dec 2026** · N Prime: [Re-test of time against entropy in the brain: the old number was bias; the finding holds inside one brain](https://nihalsulaiman.com/n-prime/time-dissipation/)
 
 <sub>From my <a href="https://nihalsulaiman.com/log/">activity log</a>, where every piece of work is recorded as it happens.</sub>
 <!-- ACTIVITY:END -->
@@ -169,15 +169,15 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
-- 🔀 **09 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-08 research articles](https://github.com/nihalunfc/fibub/pull/322)
-- 🔀 **09 Dec 2026** · nihalsulaiman.com: [Plain wording on Publications and N Prime parts; register v1.1](https://github.com/nihalunfc/nihalunfc.github.io/pull/232)
-- 🔀 **09 Dec 2026** · nihalsulaiman.com: [Group papers and N Prime pages into thesis-style parts; publish negative results](https://github.com/nihalunfc/nihalunfc.github.io/pull/231)
-- 🔀 **09 Dec 2026** · nprime: [Study G5: emergence in natural sleep and the brain's time count](https://github.com/nihalunfc/nprime/pull/124)
-- 🔀 **09 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-09 research articles](https://github.com/nihalunfc/fibub/pull/405)
-- 🔀 **09 Dec 2026** · nihalsulaiman.com: [N Prime: does the arrow of time emerge in stages? (study G5)](https://github.com/nihalunfc/nihalunfc.github.io/pull/224)
-- 🔀 **09 Dec 2026** · nprime: [Study G5: does the arrow of time emerge in stages?](https://github.com/nihalunfc/nprime/pull/121)
-- 🔀 **09 Dec 2026** · fibub.com: [Add 17 research articles (round 43), and fix primeAbove for the Eisenstein norm](https://github.com/nihalunfc/fibub/pull/404)
-- 🔀 **09 Dec 2026** · nprime: [Study Q1e: prime-clock forecast checked at 1e12, exact to 1e13](https://github.com/nihalunfc/nprime/pull/126)
+- 🔀 **11 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-11 research articles](https://github.com/nihalunfc/fibub/pull/408)
+- 🔀 **10 Dec 2026** · fibub.com: [Counter: stop full-table reads that used up the free Durable Object limit](https://github.com/nihalunfc/fibub/pull/407)
+- 🔀 **10 Dec 2026** · nprime: [Study PC1: time count in physical systems with known dissipation (colloid, GNSS clocks)](https://github.com/nihalunfc/nprime/pull/129)
+- 🔀 **10 Dec 2026** · nprime: [Study K2: records law in ice cores and varved sediments](https://github.com/nihalunfc/nprime/pull/127)
+- 🔀 **10 Dec 2026** · nihalsulaiman.com: [N Prime: physical clocks study PC1 (page + paper Draft v0.1)](https://github.com/nihalunfc/nihalunfc.github.io/pull/236)
+- 🔀 **10 Dec 2026** · nihalsulaiman.com: [N Prime: ice cores as record clocks (study K2)](https://github.com/nihalunfc/nihalunfc.github.io/pull/235)
+- 🔀 **10 Dec 2026** · nprime: [Study F1: open forecasts tested at larger heights (prime clock 1e14, gap entropy to 1e100, max gaps 1e20-1e25)](https://github.com/nihalunfc/nprime/pull/139)
+- 🔀 **10 Dec 2026** · nihalsulaiman.com: [N Prime: forecasts put to the test (prime clock 1e14, gap entropy to 1e100, max gaps above 1e20)](https://github.com/nihalunfc/nihalunfc.github.io/pull/249)
+- 🔀 **10 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-10 research articles](https://github.com/nihalunfc/fibub/pull/406)
 - 🔀 **23 Nov 2026** · Swarm Intelligence engine: [Wildfire: rule-led hybrid swarm at 1,000 drones](https://github.com/nihalunfc/swarm-intelligence/pull/27)
 
 <sub>Merged pull requests from all my public repositories, newest first (up to 3 per repository).</sub>
@@ -200,10 +200,10 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 09 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 11 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 10 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
+| **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 10 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 09 Dec 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
-| **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 09 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
-| **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 09 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
 | **Hospitality BI portfolio**<br><sub>Star-schema warehouse of 640k bookings, 10 data-quality checks, revenue command centre, staff schedule builder</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Python, SQL | Feb 2026 | 05 Nov 2026 | [Code](https://github.com/nihalunfc/hotel-business) · [Live](https://nihalsulaiman.com/projects/hospitality-bi/overview/) |
 | **Enveda CASMI 2026**<br><sub>Molecule identification from mass spectra, with a leak-free 300-structure hold-out</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Sep 2026 | 19 Sep 2026 | [Code](https://github.com/nihalunfc/CASMI-2026) · [Write-up](https://nihalsulaiman.com/projects/casmi-2026/) |
 | **WARL wildfire drone swarm**<br><sub>Deep Q-learning drone swarm with a live map dashboard and a Gemini explainer chatbot (hackathon)</sub> | <img src="https://img.shields.io/badge/-Completed-16a34a?style=flat-square" alt="Completed"> | Jupyter Notebook | Aug 2026 | 01 Sep 2026 | [Code](https://github.com/nihalunfc/GDGCHackathon2026) · [Write-up](https://nihalsulaiman.com/projects/warl-wildfire/) |
