@@ -91,15 +91,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**1,984 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,554 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**1,984 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,556 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [Sedov-Taylor blast](https://fibub.com/science/sedov-taylor/) <sub>#T2221</sub> | [ALMA sees a magnetic eruption on the red giant Mira: a field of at least 0.7 G gives an Alfvén speed near the 35 km/s launch speed](https://fibub.com/blog/discoveries/mira-giant-magnetic-eruption-alfven-speed-and-energy-budget-checked/) <sub>· 12 Dec 2026</sub> |
-| [Penrose diagrams](https://fibub.com/science/penrose-diagrams/) <sub>#T2220</sub> | [ALMA tracks hot spots on Mira's millimetre surface over 19 epochs: one ran about 8200 K hotter than the star's 2000 K disc](https://fibub.com/blog/discoveries/mira-alma-hotspots-brightness-temperature-and-spectral-index-checked/) <sub>· 12 Dec 2026</sub> |
-| [BCS-BEC crossover](https://fibub.com/science/bcs-bec-crossover/) <sub>#T2219</sub> | [JWST spectra of seven hot Jupiters: metallicity 0.5 to 30 times solar, carbon-to-oxygen ratio at or below 0.6 in all](https://fibub.com/blog/discoveries/jwst-seven-hot-jupiters-bowie-align-metallicity-0-5-to-30-times-solar-scale-heights-checked/) <sub>· 11 Dec 2026</sub> |
-| [Fluid instabilities](https://fibub.com/science/fluid-instabilities/) <sub>#T2218</sub> | [JWST hot Jupiters on tilted orbits show stronger carbon dioxide: a 3.7σ difference that rests on seven planets](https://fibub.com/blog/discoveries/jwst-misaligned-hot-jupiters-stronger-co2-colour-3-7-sigma-permutation-test-seven-planets/) <sub>· 11 Dec 2026</sub> |
-| [Magnetic reconnection](https://fibub.com/science/magnetic-reconnection/) <sub>#T2217</sub> | [Solar wind from the 2024 eclipse: the coronal energy budget only matches Parker Solar Probe once fast magnetosonic waves are counted](https://fibub.com/blog/discoveries/solar-wind-heating-2024-eclipse-coronal-energy-budget-balances-only-with-fast-mode-waves/) <sub>· 10 Dec 2026</sub> |
+| [Sedov-Taylor blast](https://fibub.com/science/sedov-taylor/) <sub>#T2221</sub> | [Roman's supernova survey is forecast to find about 10,000 Type Ia supernovae out to z = 3 and beat its dark-energy requirement, 492 against 326](https://fibub.com/blog/discoveries/roman-supernova-survey-forecast-10000-type-ia-to-z-3-rest-frame-band-and-depth-checked/) <sub>· 13 Dec 2026</sub> |
+| [Penrose diagrams](https://fibub.com/science/penrose-diagrams/) <sub>#T2220</sub> | [Fornax A, in Roman's first images, is 19.95 Mpc away by its red giants; a supernova ladder from five old galaxies gives H0 = 75.3](https://fibub.com/blog/discoveries/fornax-a-red-giant-distance-19-95-mpc-early-type-supernova-ladder-gives-h0-75/) <sub>· 13 Dec 2026</sub> |
+| [BCS-BEC crossover](https://fibub.com/science/bcs-bec-crossover/) <sub>#T2219</sub> | [ALMA sees a magnetic eruption on the red giant Mira: a field of at least 0.7 G gives an Alfvén speed near the 35 km/s launch speed](https://fibub.com/blog/discoveries/mira-giant-magnetic-eruption-alfven-speed-and-energy-budget-checked/) <sub>· 12 Dec 2026</sub> |
+| [Fluid instabilities](https://fibub.com/science/fluid-instabilities/) <sub>#T2218</sub> | [ALMA tracks hot spots on Mira's millimetre surface over 19 epochs: one ran about 8200 K hotter than the star's 2000 K disc](https://fibub.com/blog/discoveries/mira-alma-hotspots-brightness-temperature-and-spectral-index-checked/) <sub>· 12 Dec 2026</sub> |
+| [Magnetic reconnection](https://fibub.com/science/magnetic-reconnection/) <sub>#T2217</sub> | [JWST spectra of seven hot Jupiters: metallicity 0.5 to 30 times solar, carbon-to-oxygen ratio at or below 0.6 in all](https://fibub.com/blog/discoveries/jwst-seven-hot-jupiters-bowie-align-metallicity-0-5-to-30-times-solar-scale-heights-checked/) <sub>· 11 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -170,12 +170,12 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
+- 🔀 **13 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-13 research articles](https://github.com/nihalunfc/fibub/pull/410)
 - 🔀 **12 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-12 research articles](https://github.com/nihalunfc/fibub/pull/409)
 - 🔀 **11 Dec 2026** · nihalsulaiman.com: [Add Manufacturing field for the meat plant toolkit](https://github.com/nihalunfc/nihalunfc.github.io/pull/253)
 - 🔀 **11 Dec 2026** · nihalsulaiman.com: [Add Meat Plant Floor Toolkit project](https://github.com/nihalunfc/nihalunfc.github.io/pull/252)
 - 🔀 **11 Dec 2026** · nihalsulaiman.com: [Add storage budget check for pull requests](https://github.com/nihalunfc/nihalunfc.github.io/pull/251)
 - 🔀 **11 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-11 research articles](https://github.com/nihalunfc/fibub/pull/408)
-- 🔀 **10 Dec 2026** · fibub.com: [Counter: stop full-table reads that used up the free Durable Object limit](https://github.com/nihalunfc/fibub/pull/407)
 - 🔀 **10 Dec 2026** · nprime: [Study PC1: time count in physical systems with known dissipation (colloid, GNSS clocks)](https://github.com/nihalunfc/nprime/pull/129)
 - 🔀 **10 Dec 2026** · nprime: [Study K2: records law in ice cores and varved sediments](https://github.com/nihalunfc/nprime/pull/127)
 - 🔀 **10 Dec 2026** · nprime: [Study F1: open forecasts tested at larger heights (prime clock 1e14, gap entropy to 1e100, max gaps 1e20-1e25)](https://github.com/nihalunfc/nprime/pull/139)
@@ -201,7 +201,7 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 12 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 13 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 11 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 10 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 09 Dec 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
