@@ -91,15 +91,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**1,985 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,564 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**1,985 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,566 articles** and **25 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [Cosmic history](https://fibub.com/science/cosmic-history/) <sub>#T2222</sub> | [Roman's coronagraph darkened starlight to 3 × 10⁻⁸ in ground tests: Airy rings, angles and planet brightness checked](https://fibub.com/blog/discoveries/roman-coronagraph-dark-hole-raw-contrast-3e-8-airy-rings-and-planet-brightness-checked/) <sub>· 17 Dec 2026</sub> |
-| [Sedov-Taylor blast](https://fibub.com/science/sedov-taylor/) <sub>#T2221</sub> | [In the Orion Nebula, JWST finds planet-forming disks grow larger away from the hottest star: front sizes, pressure and JuMBO24 checked](https://fibub.com/blog/discoveries/orion-nebula-disks-jwst-nircam-radius-grows-with-distance-ionisation-front-and-pressure-checked/) <sub>· 17 Dec 2026</sub> |
-| [Penrose diagrams](https://fibub.com/science/penrose-diagrams/) <sub>#T2220</sub> | [Primordial black hole dark matter is not always fine-tuned: WIMP and black hole sensitivities checked](https://fibub.com/blog/discoveries/primordial-black-hole-dark-matter-fine-tuning-relic-hawking-and-collapse-checked/) <sub>· 16 Dec 2026</sub> |
-| [BCS-BEC crossover](https://fibub.com/science/bcs-bec-crossover/) <sub>#T2219</sub> | [An Earth-mass planet beyond Neptune could explain the strangest distant TNOs: orbit, brightness and tilt checked](https://fibub.com/blog/discoveries/planet-x2-earth-mass-planet-beyond-neptune-orbit-brightness-and-kozai-checked/) <sub>· 16 Dec 2026</sub> |
-| [Fluid instabilities](https://fibub.com/science/fluid-instabilities/) <sub>#T2218</sub> | [Two active black holes 175 pc apart at z = 3.273, seen through a gravitational lens: scale, X-ray flux and lens checked](https://fibub.com/blog/discoveries/mg-b2016-112-dual-black-holes-175-pc-apart-at-z-3-273-scale-flux-and-lens-checked/) <sub>· 15 Dec 2026</sub> |
+| [Cosmic history](https://fibub.com/science/cosmic-history/) <sub>#T2222</sub> | [Roman's planet hunt in the Milky Way's bulge can weigh 40 % of its lens stars to 20 %: Einstein radii, parallax and the 12-minute cadence checked](https://fibub.com/blog/discoveries/roman-microlensing-survey-lens-masses-einstein-radius-parallax-and-cadence-checked/) <sub>· 18 Dec 2026</sub> |
+| [Sedov-Taylor blast](https://fibub.com/science/sedov-taylor/) <sub>#T2221</sub> | [Cepheid distance rules that allow for metal content put the Large Magellanic Cloud within 5 % of its eclipsing-binary distance: eight bands and period recovery checked](https://fibub.com/blog/discoveries/lmc-cepheids-period-wesenheit-metallicity-distance-moduli-and-period-recovery-checked/) <sub>· 18 Dec 2026</sub> |
+| [Penrose diagrams](https://fibub.com/science/penrose-diagrams/) <sub>#T2220</sub> | [Roman's coronagraph darkened starlight to 3 × 10⁻⁸ in ground tests: Airy rings, angles and planet brightness checked](https://fibub.com/blog/discoveries/roman-coronagraph-dark-hole-raw-contrast-3e-8-airy-rings-and-planet-brightness-checked/) <sub>· 17 Dec 2026</sub> |
+| [BCS-BEC crossover](https://fibub.com/science/bcs-bec-crossover/) <sub>#T2219</sub> | [In the Orion Nebula, JWST finds planet-forming disks grow larger away from the hottest star: front sizes, pressure and JuMBO24 checked](https://fibub.com/blog/discoveries/orion-nebula-disks-jwst-nircam-radius-grows-with-distance-ionisation-front-and-pressure-checked/) <sub>· 17 Dec 2026</sub> |
+| [Fluid instabilities](https://fibub.com/science/fluid-instabilities/) <sub>#T2218</sub> | [Primordial black hole dark matter is not always fine-tuned: WIMP and black hole sensitivities checked](https://fibub.com/blog/discoveries/primordial-black-hole-dark-matter-fine-tuning-relic-hawking-and-collapse-checked/) <sub>· 16 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -170,10 +170,10 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
+- 🔀 **18 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-18 research articles](https://github.com/nihalunfc/fibub/pull/417)
 - 🔀 **17 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-17 research articles](https://github.com/nihalunfc/fibub/pull/416)
 - 🔀 **16 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-16 research articles](https://github.com/nihalunfc/fibub/pull/415)
 - 🔀 **15 Dec 2026** · Swarm Intelligence engine: [Formal study: pre-registered multi-year grid tests, tuned baselines, fair wildfire sensors](https://github.com/nihalunfc/swarm-intelligence/pull/28)
-- 🔀 **15 Dec 2026** · fibub.com: [Add Cosmic history (#T2222): the universe from Big Bang to its fate, animated for all 13 dark energy models](https://github.com/nihalunfc/fibub/pull/414)
 - 🔀 **15 Dec 2026** · nihalsulaiman.com: [Publications: labels note, DEAD model v1.3 title, plain title for the hard-problems page](https://github.com/nihalunfc/nihalunfc.github.io/pull/302)
 - 🔀 **15 Dec 2026** · nprime: [Rework after review: registration note, DEAD model retitled, prime clock folded into the D paper](https://github.com/nihalunfc/nprime/pull/172)
 - 🔀 **15 Dec 2026** · nprime: [Rework after review: short time-count paper, corrected ledger](https://github.com/nihalunfc/nprime/pull/171)
@@ -201,7 +201,7 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 17 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 18 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
 | **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
