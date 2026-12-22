@@ -92,15 +92,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**2,003 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,587 articles** and **26 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**2,003 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,592 articles** and **26 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [List widget](https://fibub.com/everyday/list-widget/) <sub>#T2252</sub> | [Redrawing a Seoul housing estate for winter-solstice sunlight lifts homes with 2 hours of sun from 50 % to 67 % but makes winter streets windier: sun angles and wind checked](https://fibub.com/blog/discoveries/seoul-winter-solstice-sunlight-rule-taller-layouts-sun-angles-and-wind-checked/) <sub>· 21 Dec 2026</sub> |
-| [Weather widget](https://fibub.com/everyday/weather-widget/) <sub>#T2251</sub> | [Young beech trees answer daytime cold in opposite ways before and after the summer solstice: day length and statistics checked](https://fibub.com/blog/discoveries/beech-autumn-timing-flips-at-the-summer-solstice-day-length-and-cooling-effects-checked/) <sub>· 21 Dec 2026</sub> |
-| [Clock widget](https://fibub.com/everyday/clock-widget/) <sub>#T2250</sub> | [A model Herculaneum scroll shows lead-bearing ink is visible to X-ray CT down to 25 µg/cm²: attenuation and contrast checked](https://fibub.com/blog/discoveries/herculaneum-model-scroll-lead-ink-25-ug-cm2-attenuation-and-ct-contrast-checked/) <sub>· 20 Dec 2026</sub> |
-| [Questions for your cancer doctor](https://fibub.com/documents/oncology-questions/) <sub>#T2237</sub> | [ATLAS finds 4.3 sigma evidence that the Higgs boson decays to two muons: rarity, significance and mass peak checked](https://fibub.com/blog/discoveries/atlas-higgs-to-two-muons-4-3-sigma-run-3-branching-ratio-significance-and-mass-peak-checked/) <sub>· 20 Dec 2026</sub> |
-| [Blood counts during chemotherapy](https://fibub.com/documents/chemo-blood-counts/) <sub>#T2236</sub> | [Chemotherapy side effects: when to call and why a diary helps](https://fibub.com/blog/guides/side-effect-diary/) <sub>· 19 Dec 2026</sub> |
+| [List widget](https://fibub.com/everyday/list-widget/) <sub>#T2252</sub> | [PDS 70's inner dust disk may resemble the early solar system: steady dust mass and drift time checked](https://fibub.com/blog/discoveries/pds-70-inner-dust-disk-early-solar-system-steady-dust-mass-and-drift-time-checked/) <sub>· 22 Dec 2026</sub> |
+| [Weather widget](https://fibub.com/everyday/weather-widget/) <sub>#T2251</sub> | [Camp Century summers were about 4.7 °C warmer when Greenland's ice sheet retreated 416,000 years ago: elevation and errors checked](https://fibub.com/blog/discoveries/greenland-camp-century-summers-4-7-c-warmer-416000-years-ago-elevation-and-errors-checked/) <sub>· 22 Dec 2026</sub> |
+| [Clock widget](https://fibub.com/everyday/clock-widget/) <sub>#T2250</sub> | [Canadian trips to the US are 'recovering.' They are still 25% below 2024](https://fibub.com/blog/canada/canada-us-travel-still-below-2024/) <sub>· 22 Dec 2026</sub> |
+| [Questions for your cancer doctor](https://fibub.com/documents/oncology-questions/) <sub>#T2237</sub> | [Canada's home prices are still falling. In the US and UK, they're at record highs](https://fibub.com/blog/canada/canada-home-prices-falling-us-uk-record-highs/) <sub>· 22 Dec 2026</sub> |
+| [Blood counts during chemotherapy](https://fibub.com/documents/chemo-blood-counts/) <sub>#T2236</sub> | [Canada ended 2025 with faster grocery inflation than the US, UK and Europe's biggest economies](https://fibub.com/blog/canada/canada-grocery-inflation-vs-g7/) <sub>· 22 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -173,10 +173,10 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
-- 🔀 **21 Dec 2026** · fibub.com: [Search trust: no "Loading…" in page text, built-in top tools, health and money notices](https://github.com/nihalunfc/fibub/pull/429)
+- 🔀 **22 Dec 2026** · fibub.com: [Blog: add Canada by the numbers, with the first three articles](https://github.com/nihalunfc/fibub/pull/432)
+- 🔀 **22 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-22 research articles](https://github.com/nihalunfc/fibub/pull/431)
+- 🔀 **21 Dec 2026** · fibub.com: [Question banks: fix the longest-answer giveaway in about 1,165 more verbal items](https://github.com/nihalunfc/fibub/pull/430)
 - 🔀 **21 Dec 2026** · nihalsulaiman.com: [Add Northvale Foods nightly ETL project](https://github.com/nihalunfc/nihalunfc.github.io/pull/303)
-- 🔀 **21 Dec 2026** · fibub.com: [NCERT practice: fix always-same answers and widen weak problems](https://github.com/nihalunfc/fibub/pull/427)
-- 🔀 **21 Dec 2026** · fibub.com: [Home screen widgets: clock, weather with grid point and snow, lists (#T2250-#T2252)](https://github.com/nihalunfc/fibub/pull/425)
 - 🔀 **15 Dec 2026** · Swarm Intelligence engine: [Formal study: pre-registered multi-year grid tests, tuned baselines, fair wildfire sensors](https://github.com/nihalunfc/swarm-intelligence/pull/28)
 - 🔀 **15 Dec 2026** · nihalsulaiman.com: [Publications: labels note, DEAD model v1.3 title, plain title for the hard-problems page](https://github.com/nihalunfc/nihalunfc.github.io/pull/302)
 - 🔀 **15 Dec 2026** · nprime: [Rework after review: registration note, DEAD model retitled, prime clock folded into the D paper](https://github.com/nihalunfc/nprime/pull/172)
@@ -204,7 +204,7 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 21 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 22 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 21 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
 | **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
