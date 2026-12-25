@@ -37,6 +37,7 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Swarm Intelligence ⭐ flagship**<br><sub>One multi-agent engine where every battery, drone or hotel system decides for itself and the group still acts as one team. 83% 3D fluid fit on chimney swifts, held out, with one term; −1,233 MW Ontario 2025 annual peak with the 2028 contracted fleet (rule: −727 MW); 704 MW average peak cut over 10 seeds (best possible 949 MW); $211k yearly saving over 5 seeds (peak-alert rule: $252k); 10.8% grid demand swings cut vs 9.1% best rule, 6.8% MPC; −86% close aircraft pairs in simulation; χ² −5 to −7 swarm models fit as well as ΛCDM; 25 real datasets in 7 groups (21 swarms, 4 cosmic); 87.2% forest saved in test fires.</sub> | , Crisis management, Energy, Hospitality, Science | <img src="https://img.shields.io/badge/-Live-16a34a?style=flat-square" alt="Live"> | Oct 2026 | Dec 2026 | [Grid batteries](https://nihalsulaiman.com/swarm/grid-batteries/) · [Wildfire drones](https://nihalsulaiman.com/swarm/wildfire-drones/) · [Hotel operations](https://nihalsulaiman.com/swarm/hotel-operations/) · [How it works](https://nihalsulaiman.com/swarm/) |
 | **Business intelligence toolkit**<br><sub>One data model, one set of quality checks and a dozen decision tools for pricing, forecasting, scheduling and reporting, built once and fitted to each sector as an edition.</sub> | Hospitality | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Oct 2026 | Nov 2026 | [Live](https://fibub.com/money/revenue-dashboard/) · [Write-up](https://nihalsulaiman.com/projects/bi-toolkit/) · [Code](https://github.com/nihalunfc/hotel-business) |
+| **Confident English (course)**<br><sub>A free course in spoken English, grammar, writing and literature for students in Kerala: hear a line, say it, record yourself and compare, talk in role plays, and fix the mistakes Malayalam speakers make most.</sub> | Teaching | <img src="https://img.shields.io/badge/-Live-16a34a?style=flat-square" alt="Live"> | Dec 2026 | Dec 2026 | [Start learning](https://fibub.com/learn/courses/confident-english/) |
 | **Northvale Foods nightly ETL**<br><sub>A tested nightly ETL pipeline for a fictional 12-store Ontario supermarket chain. Store files land as CSVs; Python and T-SQL stage them, check data quality, load a star schema in SQL Server or Azure SQL Database, and reconcile every day back to the files, ready for a Power BI report on sales, shrink and price accuracy.</sub> | Retail | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Dec 2026 | Dec 2026 | [Write-up](https://nihalsulaiman.com/projects/northvale-foods-etl/) · [Code](/projects/northvale-foods-etl/northvale-etl.zip) |
 | **Swarm Intelligence research**<br><sub>My flagship. One open-source multi-agent engine, tested against strong rules and the best possible result over many training seeds, and written up as a research paper. Applied to energy grids, oil and gas, and wildfires.</sub> |  | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Oct 2026 | Dec 2026 | [Live](https://nihalsulaiman.com/swarm/) · [Write-up](https://nihalsulaiman.com/projects/swarm-research/) · [Code](https://github.com/nihalunfc/swarm-intelligence) |
 | **Meat Plant Floor Toolkit**<br><sub>One browser page for a meat processing plant's floor data. Production yield and giveaway, waste, downtime, HACCP-style QA checks, QC measurements with control charts and Cpk, warehouse lots with FIFO and expiry, and floor calculators, with an append-ready Power BI export.</sub> |  | <img src="https://img.shields.io/badge/-Live-16a34a?style=flat-square" alt="Live"> | Dec 2026 | Dec 2026 | [Live](https://nihalsulaiman.com/projects/meat-plant-toolkit/app/) · [Write-up](https://nihalsulaiman.com/projects/meat-plant-toolkit/) · [Code](https://github.com/nihalunfc/nihalunfc.github.io/tree/main/public/projects/meat-plant-toolkit/app) |
@@ -92,21 +93,23 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**2,003 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,596 articles** and **26 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**2,125 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,630 articles** and **27 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [List widget](https://fibub.com/everyday/list-widget/) <sub>#T2252</sub> | [Dustier quasars have faster-moving black holes, a possible sign of recoil: the 0.13 correlation checked](https://fibub.com/blog/discoveries/runaway-black-holes-quasars-dust-velocity-correlation-0-13-line-width-and-half-merged-estimate-checked/) <sub>· 24 Dec 2026</sub> |
-| [Weather widget](https://fibub.com/everyday/weather-widget/) <sub>#T2251</sub> | [Four large ozone holes erased the Antarctic recovery trend for 2001 to 2023: the numbers checked](https://fibub.com/blog/discoveries/antarctic-ozone-recovery-trend-erased-by-2020-2023-ozone-holes-error-bars-and-detection-year-checked/) <sub>· 24 Dec 2026</sub> |
-| [Clock widget](https://fibub.com/everyday/clock-widget/) <sub>#T2250</sub> | [South Pole Telescope map of invisible matter agrees with the standard model to 2 %: the lensing numbers checked](https://fibub.com/blog/discoveries/south-pole-telescope-cmb-lensing-map-sigma8-omega-m-0-6046-degeneracy-and-2-percent-error-checked/) <sub>· 23 Dec 2026</sub> |
-| [Questions for your cancer doctor](https://fibub.com/documents/oncology-questions/) <sub>#T2237</sub> | [Little red dots as globular clusters in formation: the number density, the star and the mass loss checked](https://fibub.com/blog/discoveries/little-red-dots-globular-clusters-in-formation-number-density-lifetime-and-mass-loss-checked/) <sub>· 23 Dec 2026</sub> |
-| [Blood counts during chemotherapy](https://fibub.com/documents/chemo-blood-counts/) <sub>#T2236</sub> | [PDS 70's inner dust disk may resemble the early solar system: steady dust mass and drift time checked](https://fibub.com/blog/discoveries/pds-70-inner-dust-disk-early-solar-system-steady-dust-mass-and-drift-time-checked/) <sub>· 22 Dec 2026</sub> |
+| [JSON Schema](https://fibub.com/everyday/json-schema-generator/) <sub>#T2385</sub> | [How to keep track of volunteer hours so that they count](https://fibub.com/blog/guides/volunteer-hours-log/) <sub>· 25 Dec 2026</sub> |
+| [SVG optimiser](https://fibub.com/everyday/svg-optimiser/) <sub>#T2384</sub> | [What papers do you need for your taxes, and when do they arrive?](https://fibub.com/blog/guides/tax-document-checklist/) <sub>· 25 Dec 2026</sub> |
+| [Volunteer hours](https://fibub.com/everyday/volunteer-hours-log/) <sub>#T2383</sub> | [Why are SVG files so big, and what can you safely remove?](https://fibub.com/blog/guides/svg-optimiser/) <sub>· 25 Dec 2026</sub> |
+| [Family file](https://fibub.com/documents/family-documents-file/) <sub>#T2382</sub> | [S301, the fastest star in the Milky Way: how much black hole spin turns its orbit](https://fibub.com/blog/discoveries/s301-fastest-star-milky-way-black-hole-spin-precession-checked/) <sub>· 25 Dec 2026</sub> |
+| [Care rota](https://fibub.com/everyday/care-rota-maker/) <sub>#T2381</sub> | [What to put in a roommate agreement before you move in together](https://fibub.com/blog/guides/roommate-agreement-maker/) <sub>· 25 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
 📚 **Course:** [Breast cancer: from cells to survival curves](https://fibub.com/learn/courses/breast-cancer/) <sub>· 6 lessons live</sub>
 
 📚 **Course:** [CELPIP preparation: a complete free course for CELPIP-General and LS](https://fibub.com/learn/courses/celpip/) <sub>· 42 lessons live</sub>
+
+📚 **Course:** [Confident English: free spoken English and grammar for Kerala students](https://fibub.com/learn/courses/confident-english/) <sub>· 55 lessons live</sub>
 
 📚 **Course:** [Cosmology from A to Z: the story of the universe, explained simply](https://fibub.com/learn/courses/cosmology/) <sub>· 97 lessons live</sub>
 
@@ -160,12 +163,12 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🕒 Recent activity
 
 <!-- ACTIVITY:START -->
+- ✅ **25 Dec 2026** · Courses: [Confident English, a spoken English course for Kerala students, complete on fibub](https://fibub.com/learn/courses/confident-english/)
 - 🚀 **21 Dec 2026** · Northvale Foods ETL: [Northvale Foods nightly ETL: pipeline, warehouse and tests](https://nihalsulaiman.com/projects/northvale-foods-etl/)
 - ✅ **14 Dec 2026** · N Prime: [Better clock paper v1.1: ceiling wording corrected](https://nihalsulaiman.com/n-prime/better-clock/)
 - 🔧 **14 Dec 2026** · N Prime: [Synthesis v1.1: the better clock and AI abilities](https://nihalsulaiman.com/n-prime/grand-synthesis/)
 - ✅ **14 Dec 2026** · N Prime: [How much time is there? The review, v1.0](https://nihalsulaiman.com/n-prime/time-review/)
 - ✅ **14 Dec 2026** · N Prime: [A better clock from the time count](https://nihalsulaiman.com/n-prime/better-clock/)
-- ✅ **14 Dec 2026** · N Prime: [Time-count ceiling: the excess grows with the spread of time scales](https://nihalsulaiman.com/n-prime/ceiling-challenge/)
 
 <sub>From my <a href="https://nihalsulaiman.com/log/">activity log</a>, where every piece of work is recorded as it happens.</sub>
 <!-- ACTIVITY:END -->
@@ -173,15 +176,15 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
-- 🔀 **24 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-24 research articles](https://github.com/nihalunfc/fibub/pull/435)
-- 🔀 **23 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-22 research articles](https://github.com/nihalunfc/fibub/pull/434)
-- 🔀 **22 Dec 2026** · fibub.com: [Blog: add Canada by the numbers, with the first three articles](https://github.com/nihalunfc/fibub/pull/432)
+- 🔀 **25 Dec 2026** · nihalsulaiman.com: [Courses: add Confident English](https://github.com/nihalunfc/nihalunfc.github.io/pull/304)
+- 🔀 **25 Dec 2026** · fibub.com: [Confident English complete: Modules 6 to 10 (55 of 55 lessons)](https://github.com/nihalunfc/fibub/pull/446)
+- 🔀 **25 Dec 2026** · fibub.com: [28 more creator tools with on-device AI (captions, upscaler, cut-outs, 3D photo and more)](https://github.com/nihalunfc/fibub/pull/444)
+- 🔀 **25 Dec 2026** · fibub.com: [Confident English Modules 4 and 5: small words, thinking in English (31 of 55 lessons)](https://github.com/nihalunfc/fibub/pull/445)
+- 🔀 **25 Dec 2026** · nihalsulaiman.com: [Security sweep: update RSS and sitemap packages](https://github.com/nihalunfc/nihalunfc.github.io/pull/68)
 - 🔀 **21 Dec 2026** · nihalsulaiman.com: [Add Northvale Foods nightly ETL project](https://github.com/nihalunfc/nihalunfc.github.io/pull/303)
 - 🔀 **15 Dec 2026** · Swarm Intelligence engine: [Formal study: pre-registered multi-year grid tests, tuned baselines, fair wildfire sensors](https://github.com/nihalunfc/swarm-intelligence/pull/28)
-- 🔀 **15 Dec 2026** · nihalsulaiman.com: [Publications: labels note, DEAD model v1.3 title, plain title for the hard-problems page](https://github.com/nihalunfc/nihalunfc.github.io/pull/302)
 - 🔀 **15 Dec 2026** · nprime: [Rework after review: registration note, DEAD model retitled, prime clock folded into the D paper](https://github.com/nihalunfc/nprime/pull/172)
 - 🔀 **15 Dec 2026** · nprime: [Rework after review: short time-count paper, corrected ledger](https://github.com/nihalunfc/nprime/pull/171)
-- 🔀 **15 Dec 2026** · nihalsulaiman.com: [Publications: short time-count paper selected; emergence paper v3.0](https://github.com/nihalunfc/nihalunfc.github.io/pull/301)
 - 🔀 **15 Dec 2026** · nprime: [Referee pass: flagship v1.7 and DEAD model v1.2 (sharp ceiling withdrawn)](https://github.com/nihalunfc/nprime/pull/161)
 
 <sub>Merged pull requests from all my public repositories, newest first (up to 3 per repository).</sub>
@@ -204,8 +207,8 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 24 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
-| **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 21 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
+| **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 25 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 25 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
 | **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
 | **Hospitality BI portfolio**<br><sub>Star-schema warehouse of 640k bookings, 10 data-quality checks, revenue command centre, staff schedule builder</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Python, SQL | Feb 2026 | 05 Nov 2026 | [Code](https://github.com/nihalunfc/hotel-business) · [Live](https://nihalsulaiman.com/projects/hospitality-bi/overview/) |
