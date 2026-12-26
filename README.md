@@ -93,15 +93,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**2,125 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,630 articles** and **27 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**2,125 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,632 articles** and **27 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [JSON Schema](https://fibub.com/everyday/json-schema-generator/) <sub>#T2385</sub> | [How to keep track of volunteer hours so that they count](https://fibub.com/blog/guides/volunteer-hours-log/) <sub>· 25 Dec 2026</sub> |
-| [SVG optimiser](https://fibub.com/everyday/svg-optimiser/) <sub>#T2384</sub> | [What papers do you need for your taxes, and when do they arrive?](https://fibub.com/blog/guides/tax-document-checklist/) <sub>· 25 Dec 2026</sub> |
-| [Volunteer hours](https://fibub.com/everyday/volunteer-hours-log/) <sub>#T2383</sub> | [Why are SVG files so big, and what can you safely remove?](https://fibub.com/blog/guides/svg-optimiser/) <sub>· 25 Dec 2026</sub> |
-| [Family file](https://fibub.com/documents/family-documents-file/) <sub>#T2382</sub> | [S301, the fastest star in the Milky Way: how much black hole spin turns its orbit](https://fibub.com/blog/discoveries/s301-fastest-star-milky-way-black-hole-spin-precession-checked/) <sub>· 25 Dec 2026</sub> |
-| [Care rota](https://fibub.com/everyday/care-rota-maker/) <sub>#T2381</sub> | [What to put in a roommate agreement before you move in together](https://fibub.com/blog/guides/roommate-agreement-maker/) <sub>· 25 Dec 2026</sub> |
+| [JSON Schema](https://fibub.com/everyday/json-schema-generator/) <sub>#T2385</sub> | [SWOT satellite’s first tsunami map: wave speed, spreading and the size of the earthquake checked](https://fibub.com/blog/discoveries/swot-satellite-maps-tsunami-loyalty-islands-2023-speed-dispersion-and-fault-size-checked/) <sub>· 26 Dec 2026</sub> |
+| [SVG optimiser](https://fibub.com/everyday/svg-optimiser/) <sub>#T2384</sub> | [AI chats and false beliefs: 29% switched sides, but the “ChatGPT” label itself added little](https://fibub.com/blog/discoveries/ai-chatbot-false-beliefs-29-percent-switched-source-label-effect-and-power-checked/) <sub>· 26 Dec 2026</sub> |
+| [Volunteer hours](https://fibub.com/everyday/volunteer-hours-log/) <sub>#T2383</sub> | [How to keep track of volunteer hours so that they count](https://fibub.com/blog/guides/volunteer-hours-log/) <sub>· 25 Dec 2026</sub> |
+| [Family file](https://fibub.com/documents/family-documents-file/) <sub>#T2382</sub> | [What papers do you need for your taxes, and when do they arrive?](https://fibub.com/blog/guides/tax-document-checklist/) <sub>· 25 Dec 2026</sub> |
+| [Care rota](https://fibub.com/everyday/care-rota-maker/) <sub>#T2381</sub> | [Why are SVG files so big, and what can you safely remove?](https://fibub.com/blog/guides/svg-optimiser/) <sub>· 25 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -176,10 +176,10 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
+- 🔀 **26 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-26 research articles](https://github.com/nihalunfc/fibub/pull/447)
 - 🔀 **25 Dec 2026** · nihalsulaiman.com: [Courses: add Confident English](https://github.com/nihalunfc/nihalunfc.github.io/pull/304)
 - 🔀 **25 Dec 2026** · fibub.com: [Confident English complete: Modules 6 to 10 (55 of 55 lessons)](https://github.com/nihalunfc/fibub/pull/446)
 - 🔀 **25 Dec 2026** · fibub.com: [28 more creator tools with on-device AI (captions, upscaler, cut-outs, 3D photo and more)](https://github.com/nihalunfc/fibub/pull/444)
-- 🔀 **25 Dec 2026** · fibub.com: [Confident English Modules 4 and 5: small words, thinking in English (31 of 55 lessons)](https://github.com/nihalunfc/fibub/pull/445)
 - 🔀 **25 Dec 2026** · nihalsulaiman.com: [Security sweep: update RSS and sitemap packages](https://github.com/nihalunfc/nihalunfc.github.io/pull/68)
 - 🔀 **21 Dec 2026** · nihalsulaiman.com: [Add Northvale Foods nightly ETL project](https://github.com/nihalunfc/nihalunfc.github.io/pull/303)
 - 🔀 **15 Dec 2026** · Swarm Intelligence engine: [Formal study: pre-registered multi-year grid tests, tuned baselines, fair wildfire sensors](https://github.com/nihalunfc/swarm-intelligence/pull/28)
@@ -207,8 +207,8 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 26 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 25 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 25 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
 | **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
 | **Hospitality BI portfolio**<br><sub>Star-schema warehouse of 640k bookings, 10 data-quality checks, revenue command centre, staff schedule builder</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Python, SQL | Feb 2026 | 05 Nov 2026 | [Code](https://github.com/nihalunfc/hotel-business) · [Live](https://nihalsulaiman.com/projects/hospitality-bi/overview/) |
