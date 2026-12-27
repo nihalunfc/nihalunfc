@@ -93,15 +93,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**2,125 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,632 articles** and **27 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**2,125 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,634 articles** and **27 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [JSON Schema](https://fibub.com/everyday/json-schema-generator/) <sub>#T2385</sub> | [SWOT satellite’s first tsunami map: wave speed, spreading and the size of the earthquake checked](https://fibub.com/blog/discoveries/swot-satellite-maps-tsunami-loyalty-islands-2023-speed-dispersion-and-fault-size-checked/) <sub>· 26 Dec 2026</sub> |
-| [SVG optimiser](https://fibub.com/everyday/svg-optimiser/) <sub>#T2384</sub> | [AI chats and false beliefs: 29% switched sides, but the “ChatGPT” label itself added little](https://fibub.com/blog/discoveries/ai-chatbot-false-beliefs-29-percent-switched-source-label-effect-and-power-checked/) <sub>· 26 Dec 2026</sub> |
-| [Volunteer hours](https://fibub.com/everyday/volunteer-hours-log/) <sub>#T2383</sub> | [How to keep track of volunteer hours so that they count](https://fibub.com/blog/guides/volunteer-hours-log/) <sub>· 25 Dec 2026</sub> |
-| [Family file](https://fibub.com/documents/family-documents-file/) <sub>#T2382</sub> | [What papers do you need for your taxes, and when do they arrive?](https://fibub.com/blog/guides/tax-document-checklist/) <sub>· 25 Dec 2026</sub> |
-| [Care rota](https://fibub.com/everyday/care-rota-maker/) <sub>#T2381</sub> | [Why are SVG files so big, and what can you safely remove?](https://fibub.com/blog/guides/svg-optimiser/) <sub>· 25 Dec 2026</sub> |
+| [JSON Schema](https://fibub.com/everyday/json-schema-generator/) <sub>#T2385</sub> | [EMBER, the most distant little red dot: its light, colour and age checked from the paper’s numbers](https://fibub.com/blog/discoveries/ember-most-distant-little-red-dot-redshift-10-36-line-fluxes-colour-and-age-checked/) <sub>· 27 Dec 2026</sub> |
+| [SVG optimiser](https://fibub.com/everyday/svg-optimiser/) <sub>#T2384</sub> | [About 16,000 whales now feed off East Greenland: growth and prey estimates checked](https://fibub.com/blog/discoveries/east-greenland-humpback-fin-minke-whales-2015-2024-abundance-growth-and-prey-estimates-checked/) <sub>· 27 Dec 2026</sub> |
+| [Volunteer hours](https://fibub.com/everyday/volunteer-hours-log/) <sub>#T2383</sub> | [SWOT satellite’s first tsunami map: wave speed, spreading and the size of the earthquake checked](https://fibub.com/blog/discoveries/swot-satellite-maps-tsunami-loyalty-islands-2023-speed-dispersion-and-fault-size-checked/) <sub>· 26 Dec 2026</sub> |
+| [Family file](https://fibub.com/documents/family-documents-file/) <sub>#T2382</sub> | [AI chats and false beliefs: 29% switched sides, but the “ChatGPT” label itself added little](https://fibub.com/blog/discoveries/ai-chatbot-false-beliefs-29-percent-switched-source-label-effect-and-power-checked/) <sub>· 26 Dec 2026</sub> |
+| [Care rota](https://fibub.com/everyday/care-rota-maker/) <sub>#T2381</sub> | [How to keep track of volunteer hours so that they count](https://fibub.com/blog/guides/volunteer-hours-log/) <sub>· 25 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -176,10 +176,10 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
+- 🔀 **27 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-27 research articles](https://github.com/nihalunfc/fibub/pull/448)
 - 🔀 **26 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-26 research articles](https://github.com/nihalunfc/fibub/pull/447)
 - 🔀 **25 Dec 2026** · nihalsulaiman.com: [Courses: add Confident English](https://github.com/nihalunfc/nihalunfc.github.io/pull/304)
 - 🔀 **25 Dec 2026** · fibub.com: [Confident English complete: Modules 6 to 10 (55 of 55 lessons)](https://github.com/nihalunfc/fibub/pull/446)
-- 🔀 **25 Dec 2026** · fibub.com: [28 more creator tools with on-device AI (captions, upscaler, cut-outs, 3D photo and more)](https://github.com/nihalunfc/fibub/pull/444)
 - 🔀 **25 Dec 2026** · nihalsulaiman.com: [Security sweep: update RSS and sitemap packages](https://github.com/nihalunfc/nihalunfc.github.io/pull/68)
 - 🔀 **21 Dec 2026** · nihalsulaiman.com: [Add Northvale Foods nightly ETL project](https://github.com/nihalunfc/nihalunfc.github.io/pull/303)
 - 🔀 **15 Dec 2026** · Swarm Intelligence engine: [Formal study: pre-registered multi-year grid tests, tuned baselines, fair wildfire sensors](https://github.com/nihalunfc/swarm-intelligence/pull/28)
@@ -207,14 +207,14 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 26 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 27 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 25 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
 | **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
 | **Hospitality BI portfolio**<br><sub>Star-schema warehouse of 640k bookings, 10 data-quality checks, revenue command centre, staff schedule builder</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Python, SQL | Feb 2026 | 05 Nov 2026 | [Code](https://github.com/nihalunfc/hotel-business) · [Live](https://nihalsulaiman.com/projects/hospitality-bi/overview/) |
 | **Enveda CASMI 2026**<br><sub>Molecule identification from mass spectra, with a leak-free 300-structure hold-out</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Sep 2026 | 19 Sep 2026 | [Code](https://github.com/nihalunfc/CASMI-2026) · [Write-up](https://nihalsulaiman.com/projects/casmi-2026/) |
 | **WARL wildfire drone swarm**<br><sub>Deep Q-learning drone swarm with a live map dashboard and a Gemini explainer chatbot (hackathon)</sub> | <img src="https://img.shields.io/badge/-Completed-16a34a?style=flat-square" alt="Completed"> | Jupyter Notebook | Aug 2026 | 01 Sep 2026 | [Code](https://github.com/nihalunfc/GDGCHackathon2026) · [Write-up](https://nihalsulaiman.com/projects/warl-wildfire/) |
-| **Kaggle competitions**<br><sub>Notebooks for live competitions: Name That LLM, Squares in Squares, Smart Buildings</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | May 2026 | 28 Aug 2026 | [Code](https://github.com/nihalunfc/kaggle) · [Write-up](https://nihalsulaiman.com/projects/kaggle/) |
+| **Kaggle competitions**<br><sub>Notebooks for live competitions: Name That LLM, Squares in Squares, Smart Buildings</sub> | <img src="https://img.shields.io/badge/-Paused-6b7280?style=flat-square" alt="Paused"> | Jupyter Notebook | May 2026 | 28 Aug 2026 | [Code](https://github.com/nihalunfc/kaggle) · [Write-up](https://nihalsulaiman.com/projects/kaggle/) |
 | **MALLORN TDE classification**<br><sub>Physics-informed features to classify tidal disruption events; top 15% finish</sub> | <img src="https://img.shields.io/badge/-Completed-16a34a?style=flat-square" alt="Completed"> | Python | Feb 2026 | 01 Feb 2026 | [Code](https://github.com/nihalunfc/MALLORN-TDE-Classification) |
 | **CAFA protein function**<br><sub>Memory-safe pipeline using the ESM-2 transformer for multi-label protein function prediction</sub> | <img src="https://img.shields.io/badge/-Completed-16a34a?style=flat-square" alt="Completed"> | Python | Jan 2026 | 24 Jan 2026 | [Code](https://github.com/nihalunfc/cafa-protein-deep-learning) |
 <!-- REPOS:END -->
