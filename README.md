@@ -93,15 +93,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**2,126 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,636 articles** and **27 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**2,126 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,638 articles** and **27 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [Pump Prices](https://fibub.com/vehicles/pump-prices/) <sub>#T2386</sub> | [Supernova dust in Moon soil: which isotopes can keep a 100-million-year record, checked](https://fibub.com/blog/discoveries/moon-soil-supernova-dust-iron-60-plutonium-244-decay-and-100-million-year-record-checked/) <sub>· 28 Dec 2026</sub> |
-| [JSON Schema](https://fibub.com/everyday/json-schema-generator/) <sub>#T2385</sub> | [Euclid’s record quasar at redshift 8.13: its black hole mass, light and starting seed checked](https://fibub.com/blog/discoveries/euclid-most-distant-quasar-redshift-8-13-black-hole-mass-seed-and-disk-light-checked/) <sub>· 28 Dec 2026</sub> |
-| [SVG optimiser](https://fibub.com/everyday/svg-optimiser/) <sub>#T2384</sub> | [EMBER, the most distant little red dot: its light, colour and age checked from the paper’s numbers](https://fibub.com/blog/discoveries/ember-most-distant-little-red-dot-redshift-10-36-line-fluxes-colour-and-age-checked/) <sub>· 27 Dec 2026</sub> |
-| [Volunteer hours](https://fibub.com/everyday/volunteer-hours-log/) <sub>#T2383</sub> | [About 16,000 whales now feed off East Greenland: growth and prey estimates checked](https://fibub.com/blog/discoveries/east-greenland-humpback-fin-minke-whales-2015-2024-abundance-growth-and-prey-estimates-checked/) <sub>· 27 Dec 2026</sub> |
-| [Family file](https://fibub.com/documents/family-documents-file/) <sub>#T2382</sub> | [SWOT satellite’s first tsunami map: wave speed, spreading and the size of the earthquake checked](https://fibub.com/blog/discoveries/swot-satellite-maps-tsunami-loyalty-islands-2023-speed-dispersion-and-fault-size-checked/) <sub>· 26 Dec 2026</sub> |
+| [Pump Prices](https://fibub.com/vehicles/pump-prices/) <sub>#T2386</sub> | [Quadrantid meteors: parent object 2003 EH1 passed 0.1 au from the Sun 1,500 years ago, checked](https://fibub.com/blog/discoveries/quadrantids-parent-2003-eh1-passed-0-1-au-from-sun-1500-years-ago-orbit-heat-and-2027-peak-checked/) <sub>· 29 Dec 2026</sub> |
+| [JSON Schema](https://fibub.com/everyday/json-schema-generator/) <sub>#T2385</sub> | [Riemann hypothesis: how far the prime-count error limit is proved, tested to 100 million](https://fibub.com/blog/discoveries/prime-counts-riemann-hypothesis-zeros-checked-to-3-trillion-error-bound-tested-to-100-million/) <sub>· 29 Dec 2026</sub> |
+| [SVG optimiser](https://fibub.com/everyday/svg-optimiser/) <sub>#T2384</sub> | [Supernova dust in Moon soil: which isotopes can keep a 100-million-year record, checked](https://fibub.com/blog/discoveries/moon-soil-supernova-dust-iron-60-plutonium-244-decay-and-100-million-year-record-checked/) <sub>· 28 Dec 2026</sub> |
+| [Volunteer hours](https://fibub.com/everyday/volunteer-hours-log/) <sub>#T2383</sub> | [Euclid’s record quasar at redshift 8.13: its black hole mass, light and starting seed checked](https://fibub.com/blog/discoveries/euclid-most-distant-quasar-redshift-8-13-black-hole-mass-seed-and-disk-light-checked/) <sub>· 28 Dec 2026</sub> |
+| [Family file](https://fibub.com/documents/family-documents-file/) <sub>#T2382</sub> | [EMBER, the most distant little red dot: its light, colour and age checked from the paper’s numbers](https://fibub.com/blog/discoveries/ember-most-distant-little-red-dot-redshift-10-36-line-fluxes-colour-and-age-checked/) <sub>· 27 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -176,6 +176,7 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
+- 🔀 **29 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-29 research articles](https://github.com/nihalunfc/fibub/pull/451)
 - 🔀 **28 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-28 research articles](https://github.com/nihalunfc/fibub/pull/450)
 - 🔀 **27 Dec 2026** · nprime: [Audit corrections, batch 2: flagship v1.8, Bose-Saha title, registration note in data papers](https://github.com/nihalunfc/nprime/pull/175)
 - 🔀 **27 Dec 2026** · nihalsulaiman.com: [N Prime: corrected versions of 22 published papers](https://github.com/nihalunfc/nihalunfc.github.io/pull/308)
@@ -184,7 +185,6 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 - 🔀 **27 Dec 2026** · nprime: [Audit corrections: Lehmer v1.3, time-count v0.2, gap-entropy v1.3, counting-ceiling v1.2](https://github.com/nihalunfc/nprime/pull/174)
 - 🔀 **27 Dec 2026** · nihalsulaiman.com: [N Prime: corrected versions of four papers (audit 27 Dec)](https://github.com/nihalunfc/nihalunfc.github.io/pull/306)
 - 🔀 **27 Dec 2026** · nprime: [Erdős #375: label Grimm ranges as replications, recheck the 1e16 census, fix overflow](https://github.com/nihalunfc/nprime/pull/173)
-- 🔀 **27 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-27 research articles](https://github.com/nihalunfc/fibub/pull/448)
 - 🔀 **15 Dec 2026** · Swarm Intelligence engine: [Formal study: pre-registered multi-year grid tests, tuned baselines, fair wildfire sensors](https://github.com/nihalunfc/swarm-intelligence/pull/28)
 
 <sub>Merged pull requests from all my public repositories, newest first (up to 3 per repository).</sub>
@@ -207,7 +207,7 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 28 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 29 Dec 2026 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
 | **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 27 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
 | **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 27 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
