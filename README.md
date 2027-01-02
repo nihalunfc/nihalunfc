@@ -93,15 +93,15 @@ My background is a **Master's in Data Analytics** (2026) and an **MSc in Physics
 My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free In-Browser Utility Bubble): practical tools that fill the gaps people and workplaces have, built with Astro and TypeScript, served from a Cloudflare Worker, with a privacy-first public usage counter whose daily counts are exported to CSV by a scheduled GitHub Action.
 
 <!-- FIBUB:START -->
-**2,127 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,644 articles** and **27 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
+**2,127 free tools** on 7 shelves (science, everyday, money, documents, vehicles, collecting and prototypes), **372 interactive Learn pages** for school students, **1,646 articles** and **27 free courses**. Everything runs in the browser: no sign-up, no uploads, nothing stored about the visitor.
 
 | Newest tools | Latest articles |
 | :-- | :-- |
-| [PDF editor](https://fibub.com/documents/pdf-editor/) <sub>#T2387</sub> | [Zombie-ant fungus: dead ants stay on plants for a median of 413 days, and what that hides](https://fibub.com/blog/discoveries/zombie-ant-fungus-dead-ants-stay-on-plants-413-days-borneo-checked/) <sub>· 01 Jan 2027</sub> |
-| [Pump Prices](https://fibub.com/vehicles/pump-prices/) <sub>#T2386</sub> | [Myanmar earthquake fault filmed slipping 2.5 m in 1.3 seconds: the speed and curved path checked](https://fibub.com/blog/discoveries/myanmar-earthquake-fault-slip-filmed-cctv-curved-path-speed-checked/) <sub>· 01 Jan 2027</sub> |
-| [JSON Schema](https://fibub.com/everyday/json-schema-generator/) <sub>#T2385</sub> | [Bronze Age tombs at Trafalgar, Spain: 16 radiocarbon dates checked, and the effect of eating seafood](https://fibub.com/blog/discoveries/trafalgar-bronze-age-tombs-radiocarbon-dates-seafood-correction-and-years-of-use-checked/) <sub>· 31 Dec 2026</sub> |
-| [SVG optimiser](https://fibub.com/everyday/svg-optimiser/) <sub>#T2384</sub> | [New Year's resolutions: 59% kept theirs in a one-year trial, and SMART goals gave no clear gain](https://fibub.com/blog/discoveries/new-years-resolutions-randomised-trial-smart-goals-70-percent-success-dropout-checked/) <sub>· 31 Dec 2026</sub> |
-| [Volunteer hours](https://fibub.com/everyday/volunteer-hours-log/) <sub>#T2383</sub> | [Sodium superoxide acts as a one-dimensional magnet: its 34 K spin gap checked](https://fibub.com/blog/discoveries/sodium-superoxide-nao2-one-dimensional-spin-chain-34-k-spin-gap-checked/) <sub>· 30 Dec 2026</sub> |
+| [PDF editor](https://fibub.com/documents/pdf-editor/) <sub>#T2387</sub> | [TRAPPIST-1's ultraviolet light could make a lifeless planet look alive: the gas budget and JWST transits, checked](https://fibub.com/blog/discoveries/trappist-1e-ultraviolet-light-could-mimic-life-methane-ozone-carbon-monoxide-budget-and-jwst-transits-checked/) <sub>· 02 Jan 2027</sub> |
+| [Pump Prices](https://fibub.com/vehicles/pump-prices/) <sub>#T2386</sub> | [Mars glaciers around Alba Mons end in fronts up to 42° steep: how fast the ice could creep, checked](https://fibub.com/blog/discoveries/mars-alba-mons-29-steep-fronted-glaciers-ice-flow-speed-and-42-degree-fronts-checked/) <sub>· 02 Jan 2027</sub> |
+| [JSON Schema](https://fibub.com/everyday/json-schema-generator/) <sub>#T2385</sub> | [Zombie-ant fungus: dead ants stay on plants for a median of 413 days, and what that hides](https://fibub.com/blog/discoveries/zombie-ant-fungus-dead-ants-stay-on-plants-413-days-borneo-checked/) <sub>· 01 Jan 2027</sub> |
+| [SVG optimiser](https://fibub.com/everyday/svg-optimiser/) <sub>#T2384</sub> | [Myanmar earthquake fault filmed slipping 2.5 m in 1.3 seconds: the speed and curved path checked](https://fibub.com/blog/discoveries/myanmar-earthquake-fault-slip-filmed-cctv-curved-path-speed-checked/) <sub>· 01 Jan 2027</sub> |
+| [Volunteer hours](https://fibub.com/everyday/volunteer-hours-log/) <sub>#T2383</sub> | [Bronze Age tombs at Trafalgar, Spain: 16 radiocarbon dates checked, and the effect of eating seafood](https://fibub.com/blog/discoveries/trafalgar-bronze-age-tombs-radiocarbon-dates-seafood-correction-and-years-of-use-checked/) <sub>· 31 Dec 2026</sub> |
 
 📚 **Course:** [Astronomy: the science of stars, planets and galaxies](https://fibub.com/learn/courses/astronomy/) <sub>· 31 lessons live</sub>
 
@@ -176,9 +176,9 @@ My open-source side project ([fibub](https://github.com/nihalunfc/fibub), Free I
 ## 🔀 Shipped across my repositories
 
 <!-- SHIPPED:START -->
+- 🔀 **02 Jan 2027** · fibub.com: [ArticlePipeline01: 2027-01-02 research articles](https://github.com/nihalunfc/fibub/pull/459)
 - 🔀 **01 Jan 2027** · fibub.com: [ArticlePipeline01: 2026-12-31 research articles](https://github.com/nihalunfc/fibub/pull/457)
 - 🔀 **31 Dec 2026** · fibub.com: [ArticlePipeline01: 2026-12-30 research articles](https://github.com/nihalunfc/fibub/pull/456)
-- 🔀 **30 Dec 2026** · fibub.com: [Declare the PDF editor's font package](https://github.com/nihalunfc/fibub/pull/455)
 - 🔀 **27 Dec 2026** · nprime: [Audit corrections, batch 2: flagship v1.8, Bose-Saha title, registration note in data papers](https://github.com/nihalunfc/nprime/pull/175)
 - 🔀 **27 Dec 2026** · nihalsulaiman.com: [N Prime: corrected versions of 22 published papers](https://github.com/nihalunfc/nihalunfc.github.io/pull/308)
 - 🔀 **27 Dec 2026** · nihalsulaiman.com: [Zenodo DOIs for the four corrected papers](https://github.com/nihalunfc/nihalunfc.github.io/pull/307)
@@ -207,9 +207,9 @@ Only finished or in-progress work is listed. Dates come straight from GitHub, an
 <!-- REPOS:START -->
 | Repository | Status | Language | Started | Last updated | Links |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 01 Jan 2027 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **fibub.com**<br><sub>1,000+ free, open-source tools that run entirely in the browser, plus Learn pages, articles and courses (Astro, TypeScript, Cloudflare)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro, TypeScript | Nov 2026 | 02 Jan 2027 | [Code](https://github.com/nihalunfc/fibub) · [Live](https://fibub.com/) |
+| **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 01 Jan 2027 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **nprime**<br><sub>New work, details coming soon</sub> | <img src="https://img.shields.io/badge/-New-7c3aed?style=flat-square" alt="New"> | Python | Dec 2026 | 27 Dec 2026 | [Code](https://github.com/nihalunfc/nprime) |
-| **nihalsulaiman.com**<br><sub>Portfolio, blog, free BI tools and a 7-week ETL course (Astro, GitHub Actions)</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Astro | Oct 2026 | 27 Dec 2026 | [Code](https://github.com/nihalunfc/nihalunfc.github.io) · [Live](https://nihalsulaiman.com/) |
 | **Swarm Intelligence engine**<br><sub>The multi-agent engine behind the grid, wildfire and hotel demos, with experiments and a paper</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Jul 2026 | 15 Dec 2026 | [Code](https://github.com/nihalunfc/swarm-intelligence) · [Live demos](https://nihalsulaiman.com/swarm/) |
 | **Hospitality BI portfolio**<br><sub>Star-schema warehouse of 640k bookings, 10 data-quality checks, revenue command centre, staff schedule builder</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Python, SQL | Feb 2026 | 05 Nov 2026 | [Code](https://github.com/nihalunfc/hotel-business) · [Live](https://nihalsulaiman.com/projects/hospitality-bi/overview/) |
 | **Enveda CASMI 2026**<br><sub>Molecule identification from mass spectra, with a leak-free 300-structure hold-out</sub> | <img src="https://img.shields.io/badge/-In%20progress-2563eb?style=flat-square" alt="In progress"> | Jupyter Notebook | Sep 2026 | 19 Sep 2026 | [Code](https://github.com/nihalunfc/CASMI-2026) · [Write-up](https://nihalsulaiman.com/projects/casmi-2026/) |
